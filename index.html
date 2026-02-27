@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Milinda Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>Milinda Rathnayaka</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button onclick="toggleDarkMode()">🌙</button>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Hello, I'm <span>Milinda</span></h1>
+    <p>IT Undergraduate | SQL & Database Enthusiast | Future Full Stack Developer</p>
+    <button onclick="scrollToSection('contact')">Hire Me</button>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am an IT undergraduate at SLIIT Malabe specializing in Information Technology.
+       I have strong knowledge in SQL, Databases, and Web Development.</p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="skill">
+        <p>HTML</p>
+        <div class="progress"><div style="width:90%"></div></div>
+    </div>
+    <div class="skill">
+        <p>CSS</p>
+        <div class="progress"><div style="width:80%"></div></div>
+    </div>
+    <div class="skill">
+        <p>JavaScript</p>
+        <div class="progress"><div style="width:70%"></div></div>
+    </div>
+    <div class="skill">
+        <p>SQL</p>
+        <div class="progress"><div style="width:85%"></div></div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="project-container">
+        <div class="card">
+            <h3>Payment Management System</h3>
+            <p>Java, JSP, MySQL based web application.</p>
+        </div>
+        <div class="card">
+            <h3>Database Analytics Project</h3>
+            <p>Advanced SQL queries and reporting.</p>
+        </div>
+        <div class="card">
+            <h3>Fish Market System (MERN)</h3>
+            <p>Modern full stack web application.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Milinda Rathnayaka | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
